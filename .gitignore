@@ -4,3 +4,5 @@
 /example/build/
 /pubspec.lock
 /example/pubspec.lock
+/.firebase/
+*.log

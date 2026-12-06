@@ -4,9 +4,9 @@ The interactive Flutter web gallery lives in `example/`. It belongs to the dedic
 
 ## One-time setup
 
-1. Create the Firebase project `luma-glass-ui-laplaceapps` under the Laplace Apps Google account. If this globally unique project ID is unavailable, update `.firebaserc` to the ID actually created.
-2. Enable Firebase Hosting in that project, creating its default Hosting site.
-3. In Firebase Hosting, add `luma-glass-ui.laplaceapps.com` as a custom domain. Add the exact DNS records shown by Firebase at the domain's DNS provider. Wait for verification and SSL provisioning before sharing the custom URL.
+The project `luma-glass-ui-laplaceapps` and its default Hosting site are live at <https://luma-glass-ui-laplaceapps.web.app/>.
+
+The custom domain `luma-glass-ui.laplaceapps.com` has been added in Firebase. Cloudflare has a DNS-only CNAME named `luma-glass-ui` pointing to `luma-glass-ui-laplaceapps.web.app`. Wait for Firebase DNS verification and SSL provisioning before sharing the custom URL.
 
 ## Build and deploy
 
@@ -25,4 +25,4 @@ firebase deploy --project luma-glass-ui-laplaceapps --only hosting
 
 The build is static and needs no Firebase client SDK credentials. The package's `example/` source is included on pub.dev, but pub.dev does not host the running gallery.
 
-After the custom domain works, link it in this package's README and `homepage` before publishing to pub.dev.
+After the custom domain works, switch this package's README and `homepage` from the live `web.app` URL to the custom URL before publishing to pub.dev.

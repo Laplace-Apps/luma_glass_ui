@@ -18,14 +18,14 @@ Surfaces support light and dark themes and switch to an opaque fill when Flutter
 
 ## Try the interactive gallery
 
-The example is a Flutter web app. It shows every public visual component against interchangeable backdrops, with live theme and accent controls. The gallery settings and examples use the glass kit too. Dialogs, sheets, menus, form inputs, date selection, navigation, and feedback can be used in the browser.
+Try the [live interactive gallery](https://luma-glass-ui-laplaceapps.web.app/). It shows every public visual component against interchangeable backdrops, with live theme and accent controls. The gallery settings and examples use the glass kit too. Dialogs, sheets, menus, form inputs, date selection, navigation, and feedback can be used in the browser.
 
 ```sh
 cd example
 flutter run -d chrome
 ```
 
-Build a static site with `flutter build web --release`. Host `example/build/web` on any static web host. The example is also bundled with the package source on pub.dev. A public gallery URL will be added after hosting is configured.
+Build a static site with `flutter build web --release`. The example is also bundled with the package source on pub.dev.
 
 ## Install
 
@@ -61,4 +61,4 @@ Glass blurs the **content behind** it. Place these widgets above a colorful imag
 
 ## Status
 
-This is an initial package candidate. The gallery and API are implemented locally; pub.dev publishing and public site hosting have not happened yet.
+The gallery is live on Firebase Hosting. The package has not yet been published on pub.dev.

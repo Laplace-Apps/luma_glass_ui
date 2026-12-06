@@ -7,3 +7,5 @@
 /example/pubspec.lock
 /firebase.json
 /GALLERY_HOSTING.md
+/.firebase/
+*.log

@@ -1,7 +1,7 @@
 name: luma_glass_ui
 description: A composable glass-inspired Flutter UI kit with surfaces, controls, navigation, and overlays.
 version: 0.1.0
-homepage: https://github.com/Laplace-Apps/luma_glass_ui
+homepage: https://luma-glass-ui-laplaceapps.web.app
 repository: https://github.com/Laplace-Apps/luma_glass_ui
 issue_tracker: https://github.com/Laplace-Apps/luma_glass_ui/issues
 topics:
