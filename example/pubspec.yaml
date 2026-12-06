@@ -1,0 +1,17 @@
+name: luma_glass_ui_gallery
+description: Interactive web gallery for Luma Glass UI.
+publish_to: none
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  luma_glass_ui:
+    path: ../
+  cupertino_icons: ^1.0.8
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true

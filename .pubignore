@@ -1,0 +1,9 @@
+/.dart_tool/
+/build/
+/example/.dart_tool/
+/example/build/
+/test/
+/pubspec.lock
+/example/pubspec.lock
+/firebase.json
+/GALLERY_HOSTING.md
