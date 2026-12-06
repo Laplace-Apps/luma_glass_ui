@@ -13,6 +13,7 @@ A Flutter-only collection of glass-inspired surfaces, controls, navigation, and 
 | Navigation | `GlassNavigationDock`, `GlassTabs` |
 | Feedback | `GlassProgressBar`, `GlassSpinner`, `GlassStatusBanner`, `showGlassSnackBar` |
 | Overlays | `GlassDialog`, `GlassSheet`, anchored `showGlassMenu` |
+| Material bridge | `LumaGlassTheme.apply` for app-wide default Material controls |
 
 Surfaces support light and dark themes and switch to an opaque fill when Flutter reports high contrast. All controls use the host app's `ColorScheme`.
 
@@ -48,4 +49,20 @@ GlassCard(
 ```
 
 Glass blurs the **content behind** it. Place these widgets above a colorful image, gradient, or page content to see the effect. `GlassSurface` exposes named presets such as `floating`, `detailPane`, `menu`, `sheet`, `dialog`, `bodyScrim`, `appBarScrim`, `pageWash`, and `photoWash`. Use `GlassStyle` and `GlassTokens` when building additional components in the same visual language.
+
+To give an existing Flutter app matching defaults for cards, buttons, fields,
+selection controls, menus, dialogs, sheets, navigation and feedback, apply the
+Material bridge to each theme:
+
+```dart
+MaterialApp(
+  theme: LumaGlassTheme.apply(ThemeData.light()),
+  darkTheme: LumaGlassTheme.apply(ThemeData.dark()),
+  home: const MyHomePage(),
+)
+```
+
+Material themes can supply translucent fills and outlines, but they cannot add
+backdrop blur to arbitrary Material widgets. Use the explicit `GlassSurface`,
+`GlassCard`, `GlassDialog` and other Luma widgets for real backdrop glass.
 

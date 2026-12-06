@@ -1,3 +1,8 @@
+## 0.2.0
+
+- Added `LumaGlassTheme.apply` to style Flutter's standard Material controls
+  consistently alongside explicit glass surfaces.
+
 ## 0.1.0
 
 - Initial Flutter-only glass UI kit extracted from NoteTogether's visual system.
