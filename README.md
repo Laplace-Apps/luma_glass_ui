@@ -29,18 +29,8 @@ Build a static site with `flutter build web --release`. The example is also bund
 
 ## Install
 
-After the first pub.dev release:
-
 ```sh
 flutter pub add luma_glass_ui
-```
-
-Until then, use a path dependency from this repository.
-
-```yaml
-dependencies:
-  luma_glass_ui:
-    path: packages/luma_glass_ui
 ```
 
 ```dart
@@ -59,6 +49,3 @@ GlassCard(
 
 Glass blurs the **content behind** it. Place these widgets above a colorful image, gradient, or page content to see the effect. `GlassSurface` exposes named presets such as `floating`, `detailPane`, `menu`, `sheet`, `dialog`, `bodyScrim`, `appBarScrim`, `pageWash`, and `photoWash`. Use `GlassStyle` and `GlassTokens` when building additional components in the same visual language.
 
-## Status
-
-The gallery is live on Firebase Hosting. The package has not yet been published on pub.dev.
