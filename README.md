@@ -18,7 +18,7 @@ Surfaces support light and dark themes and switch to an opaque fill when Flutter
 
 ## Try the interactive gallery
 
-Try the [live interactive gallery](https://luma-glass-ui-laplaceapps.web.app/). It shows every public visual component against interchangeable backdrops, with live theme and accent controls. The gallery settings and examples use the glass kit too. Dialogs, sheets, menus, form inputs, date selection, navigation, and feedback can be used in the browser.
+Try the [live interactive gallery](https://luma-glass-ui.laplaceapps.com/). It shows every public visual component against interchangeable backdrops, with live theme and accent controls. The gallery settings and examples use the glass kit too. Dialogs, sheets, menus, form inputs, date selection, navigation, and feedback can be used in the browser.
 
 ```sh
 cd example

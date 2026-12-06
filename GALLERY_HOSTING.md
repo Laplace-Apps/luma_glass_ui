@@ -6,7 +6,7 @@ The interactive Flutter web gallery lives in `example/`. It belongs to the dedic
 
 The project `luma-glass-ui-laplaceapps` and its default Hosting site are live at <https://luma-glass-ui-laplaceapps.web.app/>.
 
-The custom domain `luma-glass-ui.laplaceapps.com` has been added in Firebase. Cloudflare has a DNS-only CNAME named `luma-glass-ui` pointing to `luma-glass-ui-laplaceapps.web.app`. Wait for Firebase DNS verification and SSL provisioning before sharing the custom URL.
+The custom domain <https://luma-glass-ui.laplaceapps.com/> is live. Cloudflare has a DNS-only CNAME named `luma-glass-ui` pointing to `luma-glass-ui-laplaceapps.web.app`.
 
 ## Build and deploy
 
@@ -25,4 +25,4 @@ firebase deploy --project luma-glass-ui-laplaceapps --only hosting
 
 The build is static and needs no Firebase client SDK credentials. The package's `example/` source is included on pub.dev, but pub.dev does not host the running gallery.
 
-After the custom domain works, switch this package's README and `homepage` from the live `web.app` URL to the custom URL before publishing to pub.dev.
+The package's README and `homepage` point to the custom URL. The `web.app` URL remains available as a fallback.
