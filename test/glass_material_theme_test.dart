@@ -17,6 +17,12 @@ void main() {
       expect(glass.cardTheme.color, fill);
       expect(glass.inputDecorationTheme.fillColor, fill);
       expect(glass.iconButtonTheme.style?.backgroundColor?.resolve({}), fill);
+      expect(glass.listTileTheme.tileColor, Colors.transparent);
+      expect(
+        glass.textButtonTheme.style?.backgroundColor?.resolve({}),
+        Colors.transparent,
+      );
+      expect(glass.textButtonTheme.style?.side?.resolve({}), BorderSide.none);
       expect(
         glass.filledButtonTheme.style?.minimumSize?.resolve({}),
         const Size(44, 44),

@@ -47,13 +47,25 @@ abstract final class LumaGlassTheme {
         shape: shape,
         clipBehavior: Clip.antiAlias,
       ),
-      listTileTheme: base.listTileTheme.copyWith(tileColor: fill, shape: shape),
+      // A list tile often sits *inside* a glass sheet or card. Its parent
+      // owns the surface; painting another fill here creates nested panels.
+      listTileTheme: base.listTileTheme.copyWith(tileColor: Colors.transparent),
       filledButtonTheme: FilledButtonThemeData(style: button(emphasized: true)),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: button(emphasized: true),
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(style: button()),
-      textButtonTheme: TextButtonThemeData(style: button()),
+      // TextButton is the quiet action in dialogs and sheets (Cancel, Clear,
+      // links). Keep it as text; use OutlinedButton for a glass capsule.
+      textButtonTheme: TextButtonThemeData(
+        style: ButtonStyle(
+          foregroundColor: WidgetStatePropertyAll(cs.primary),
+          minimumSize: const WidgetStatePropertyAll(Size(44, 44)),
+          backgroundColor: const WidgetStatePropertyAll(Colors.transparent),
+          side: const WidgetStatePropertyAll(BorderSide.none),
+          elevation: const WidgetStatePropertyAll(0),
+        ),
+      ),
       iconButtonTheme: IconButtonThemeData(
         style: ButtonStyle(
           backgroundColor: WidgetStatePropertyAll(fill),

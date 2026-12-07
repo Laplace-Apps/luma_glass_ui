@@ -1,3 +1,8 @@
+## 0.2.1
+
+- Keep text actions unframed and list rows transparent inside glass parents,
+  avoiding nested fills in dialogs, settings, and grouped cards.
+
 ## 0.2.0
 
 - Added `LumaGlassTheme.apply` to style Flutter's standard Material controls
