@@ -902,13 +902,16 @@ class _GalleryAppState extends State<GalleryApp> {
                                 [
                                   _DemoCard(
                                     title: 'Dialog',
-                                    subtitle: 'A centered decision',
+                                    subtitle: 'Readable over a dim barrier',
                                     child: GlassButton(
                                       label: 'Open dialog',
                                       icon: Icons.open_in_new,
                                       onPressed: () => showGlassDialog<void>(
                                         context,
-                                        builder: (ctx) => GlassDialog(
+                                        barrierColor: Colors.black.withValues(
+                                          alpha: 0.38,
+                                        ),
+                                        builder: (ctx) => GlassDialog.opaque(
                                           title: 'A clear decision',
                                           actions: [
                                             GlassButton(
@@ -918,7 +921,7 @@ class _GalleryAppState extends State<GalleryApp> {
                                             ),
                                           ],
                                           child: const Text(
-                                            'The glass keeps your page visible while drawing attention here.',
+                                            'The solid reading surface keeps this copy clear while glass actions remain available.',
                                           ),
                                         ),
                                       ),
@@ -927,13 +930,14 @@ class _GalleryAppState extends State<GalleryApp> {
                                   _DemoCard(
                                     title: 'Bottom sheet',
                                     subtitle:
-                                        'Content that rises from the edge',
+                                        'Solid surface for forms and lists',
                                     child: GlassButton(
                                       label: 'Open sheet',
                                       icon: Icons.vertical_align_top,
                                       onPressed: () => showGlassSheet<void>(
                                         context,
-                                        builder: (ctx) => GlassSheet(
+                                        solidSurface: true,
+                                        builder: (ctx) => GlassSheet.opaque(
                                           title: 'Your options',
                                           child: Column(
                                             mainAxisSize: MainAxisSize.min,

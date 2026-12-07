@@ -1,3 +1,12 @@
+## 0.2.2
+
+- Add solid `GlassDialog.opaque`, `GlassSheet.opaque`, and readable modal surface
+  presets for copy and forms shown over dim barriers.
+- Let `showGlassSheet(solidSurface: true)` paint a solid background for plain
+  sheet content, and allow custom dialog and sheet barrier colors.
+- Keep standard Material dialogs and bottom sheets opaque when using
+  `LumaGlassTheme.apply`.
+
 ## 0.2.1
 
 - Keep text actions unframed and list rows transparent inside glass parents,

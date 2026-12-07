@@ -18,6 +18,8 @@ void main() {
       expect(glass.inputDecorationTheme.fillColor, fill);
       expect(glass.iconButtonTheme.style?.backgroundColor?.resolve({}), fill);
       expect(glass.listTileTheme.tileColor, Colors.transparent);
+      expect(glass.dialogTheme.backgroundColor, base.colorScheme.surface);
+      expect(glass.bottomSheetTheme.backgroundColor, base.colorScheme.surface);
       expect(
         glass.textButtonTheme.style?.backgroundColor?.resolve({}),
         Colors.transparent,

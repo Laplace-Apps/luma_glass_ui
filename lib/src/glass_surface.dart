@@ -16,6 +16,8 @@ enum _GlassKind {
   menu,
   sheet,
   dialog,
+  readableSheet,
+  readableDialog,
 }
 
 /// One translucent surface. Every piece of glass in the app is one of the
@@ -74,6 +76,16 @@ class GlassSurface extends StatelessWidget {
     : _kind = _GlassKind.dialog,
       _fillOpacityOverride = null;
 
+  /// Solid modal surface for forms and text over a dim barrier.
+  const GlassSurface.readableSheet({super.key, this.borderRadius, this.child})
+    : _kind = _GlassKind.readableSheet,
+      _fillOpacityOverride = null;
+
+  /// Solid modal surface for confirmation copy over a dim barrier.
+  const GlassSurface.readableDialog({super.key, this.borderRadius, this.child})
+    : _kind = _GlassKind.readableDialog,
+      _fillOpacityOverride = null;
+
   /// Test hooks for the edge lights.
   static const Key topSpecularKey = ValueKey('glass_top_specular');
   static const Key bottomEdgeKey = ValueKey('glass_bottom_edge');
@@ -96,6 +108,8 @@ class GlassSurface extends StatelessWidget {
     _GlassKind.menu => GlassTokens.menu(cs),
     _GlassKind.sheet => GlassTokens.sheet(cs),
     _GlassKind.dialog => GlassTokens.dialog(cs),
+    _GlassKind.readableSheet => GlassTokens.sheet(cs).asOpaque(cs.surface),
+    _GlassKind.readableDialog => GlassTokens.dialog(cs).asOpaque(cs.surface),
   };
 
   @override

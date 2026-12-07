@@ -120,12 +120,14 @@ abstract final class LumaGlassTheme {
         collapsedShape: shape,
       ),
       dialogTheme: base.dialogTheme.copyWith(
-        backgroundColor: fill,
+        // Material dialogs have their own dim barrier. A translucent chip
+        // fill behind reading content loses contrast against that barrier.
+        backgroundColor: cs.surface,
         surfaceTintColor: Colors.transparent,
         shape: shape,
       ),
       bottomSheetTheme: base.bottomSheetTheme.copyWith(
-        backgroundColor: fill,
+        backgroundColor: cs.surface,
         surfaceTintColor: Colors.transparent,
         shape: shape,
       ),
