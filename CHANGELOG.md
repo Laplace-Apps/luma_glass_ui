@@ -1,3 +1,8 @@
+## 0.2.3
+
+- Add `GlassSurface.standaloneAppBarScrim` for readable, lighter headers over
+  unwashed wallpaper while retaining the paired app bar and body scrim look.
+
 ## 0.2.2
 
 - Add solid `GlassDialog.opaque`, `GlassSheet.opaque`, and readable modal surface

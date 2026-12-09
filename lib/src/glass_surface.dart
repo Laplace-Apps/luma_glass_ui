@@ -9,6 +9,7 @@ import 'glass_tokens.dart';
 enum _GlassKind {
   floating,
   appBarScrim,
+  standaloneAppBarScrim,
   bodyScrim,
   detailPane,
   pageWash,
@@ -41,6 +42,14 @@ class GlassSurface extends StatelessWidget {
 
   const GlassSurface.appBarScrim({super.key, this._fillOpacityOverride})
     : _kind = _GlassKind.appBarScrim,
+      borderRadius = null,
+      child = null;
+
+  /// Lighter header wash for a page whose body has no [GlassSurface.bodyScrim].
+  /// Use [GlassSurface.appBarScrim] when the body has the matching wash.
+  const GlassSurface.standaloneAppBarScrim({super.key})
+    : _kind = _GlassKind.standaloneAppBarScrim,
+      _fillOpacityOverride = null,
       borderRadius = null,
       child = null;
 
@@ -101,6 +110,7 @@ class GlassSurface extends StatelessWidget {
       cs,
       fillOpacity: _fillOpacityOverride,
     ),
+    _GlassKind.standaloneAppBarScrim => GlassTokens.standaloneAppBarScrim(cs),
     _GlassKind.bodyScrim => GlassTokens.bodyScrim(cs),
     _GlassKind.detailPane => GlassTokens.detailPane(cs),
     _GlassKind.pageWash => GlassTokens.pageWash(cs),

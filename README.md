@@ -50,6 +50,10 @@ GlassCard(
 
 Glass blurs the **content behind** it. Place these widgets above a colorful image, gradient, or page content to see the effect. `GlassSurface` exposes named presets such as `floating`, `detailPane`, `menu`, `sheet`, `dialog`, `bodyScrim`, `appBarScrim`, `pageWash`, and `photoWash`. Use `GlassStyle` and `GlassTokens` when building additional components in the same visual language.
 
+For an app bar above `GlassSurface.bodyScrim`, use `GlassSurface.appBarScrim`
+so both areas have the same wash. Above an unwashed wallpaper or transparent
+page body, use `GlassSurface.standaloneAppBarScrim` to avoid a dark band.
+
 To give an existing Flutter app matching defaults for cards, buttons, fields,
 selection controls, menus, dialogs, sheets, navigation and feedback, apply the
 Material bridge to each theme:

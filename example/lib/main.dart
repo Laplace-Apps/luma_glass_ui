@@ -348,7 +348,7 @@ class _GalleryAppState extends State<GalleryApp> {
                                   ),
                                   _DemoCard(
                                     title: 'App bar scrim',
-                                    subtitle: 'A soft wash and lower edge',
+                                    subtitle: 'Pair with a body scrim',
                                     child: SizedBox(
                                       width: 200,
                                       height: 72,
@@ -356,6 +356,23 @@ class _GalleryAppState extends State<GalleryApp> {
                                         children: const [
                                           Positioned.fill(
                                             child: GlassSurface.appBarScrim(),
+                                          ),
+                                          Center(child: Text('Page title')),
+                                        ],
+                                      ),
+                                    ),
+                                  ),
+                                  _DemoCard(
+                                    title: 'Standalone app bar',
+                                    subtitle: 'Lighter over unwashed wallpaper',
+                                    child: SizedBox(
+                                      width: 200,
+                                      height: 72,
+                                      child: Stack(
+                                        children: const [
+                                          Positioned.fill(
+                                            child:
+                                                GlassSurface.standaloneAppBarScrim(),
                                           ),
                                           Center(child: Text('Page title')),
                                         ],

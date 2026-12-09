@@ -65,14 +65,19 @@ abstract final class GlassTokens {
   /// the capsule does. No top light: the bar's top edge is the physical
   /// screen edge behind the status bar (measured at rows 0–2 on device), so
   /// a specular there is a layer nobody sees. The hairline is onSurface, not
-  /// white: white vanishes on light mode's white surface. [fillOpacity]
-  /// exists only for the profile screen, which has no body wash under it.
+  /// white: white vanishes on light mode's white surface. Pair with
+  /// [bodyScrim] to keep the header and body wash at the same opacity.
   static GlassStyle appBarScrim(ColorScheme cs, {double? fillOpacity}) =>
       GlassStyle(
         blur: washBlur,
         fillColor: _scrimFill(cs, opacity: fillOpacity),
         bottomEdge: cs.onSurface.withValues(alpha: 0.08),
       );
+
+  /// App bar over an unwashed wallpaper. The standard dark fill (0.72)
+  /// creates a heavy band when the body has no matching [bodyScrim].
+  static GlassStyle standaloneAppBarScrim(ColorScheme cs) =>
+      appBarScrim(cs, fillOpacity: _isLight(cs) ? 0.45 : 0.28);
 
   /// Body wash over the wallpaper. Same fill as [appBarScrim], no edges — the
   /// seam between bar and body is drawn once, by the bar.
